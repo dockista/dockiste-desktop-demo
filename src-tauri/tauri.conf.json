@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Trading Desk",
+  "mainBinaryName": "trading-desk",
+  "version": "0.1.0",
+  "identifier": "io.github.dockista.demo.trading",
+  "build": {
+    "beforeDevCommand": "pnpm web",
+    "devUrl": "http://localhost:1430",
+    "beforeBuildCommand": "pnpm web:build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "create": false, "label": "main", "title": "Trading", "width": 1600, "height": 950, "maximized": true, "theme": "Dark", "backgroundColor": "#08090b" }],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "plugins": {
+    "dockista": {
+      "apps": [
+        { "id": "research", "title": "Research", "url": "http://localhost:4811/" },
+        { "id": "risk", "title": "Risk", "url": "http://localhost:4812/" },
+        { "id": "chat", "title": "Chat", "url": "http://localhost:4813/" },
+        { "id": "calendar", "title": "Calendar", "url": "http://localhost:4814/" },
+        { "id": "ecb", "title": "ECB", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" }
+      ]
+    }
+  },
+  "bundle": { "active": true, "targets": ["msi"], "icon": ["icons/icon.ico"] }
+}

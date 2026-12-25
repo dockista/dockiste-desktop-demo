@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "own-windows",
+  "description": "The windows of the trading desk itself. The web apps get their rights from the plugin.",
+  "windows": ["main", "dockista-workspace-*"],
+  "permissions": ["dockista:default"]
+}

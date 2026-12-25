@@ -1,0 +1,8 @@
+node_modules
+dist
+target
+src-tauri/gen
+*.tsbuildinfo
+.DS_Store
+# Points cargo at a checkout of dockista-desktop next to this repository, see README.
+.cargo

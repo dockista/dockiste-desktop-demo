@@ -1,0 +1,4 @@
+:root { --brand: #b79bff; }
+:root[data-theme='light'] { --brand: #6b3fd4; }
+.bar.warn i { background: #f5a623; }
+.bar.over i { background: var(--down); }

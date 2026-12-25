@@ -1,0 +1,4 @@
+:root { --brand: #ff9f6b; }
+:root[data-theme='light'] { --brand: #b3501a; }
+.dots { letter-spacing: 2px; color: var(--brand); }
+tr.soon td { background: var(--well); }

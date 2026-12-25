@@ -1,0 +1,13 @@
+:root { --brand: #5bc8e8; }
+:root[data-theme='light'] { --brand: #0b6e8c; }
+body { display: grid; grid-template-rows: auto 1fr auto; height: 100vh; }
+nav { display: flex; gap: 4px; }
+nav button { border-color: transparent; }
+nav button[aria-pressed='true'] { border-color: var(--brand); }
+ol { margin: 0; padding: 6px 12px; overflow: auto; list-style: none; scrollbar-width: thin; }
+li { display: grid; grid-template-columns: 38px 62px 1fr; gap: 6px; padding: 2px 0; }
+li b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+li.mine b { color: var(--brand); }
+li button { padding: 0 4px; border: 0; background: var(--well); }
+form { padding: 6px 12px 10px; }
+input { width: 100%; padding: 6px 9px; border: 1px solid var(--line); border-radius: 5px; background: var(--well); color: inherit; font: inherit; }
