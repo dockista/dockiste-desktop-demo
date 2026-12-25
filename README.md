@@ -20,9 +20,6 @@ pnpm install
 pnpm start    # the first start takes some minutes
 ```
 
-While dockista-desktop is private, cargo needs your git login for it. If it cannot fetch the repository,
-set `CARGO_NET_GIT_FETCH_WITH_CLI=true`.
-
 ## What to try
 
 - Open **Everything**: fourteen panes at once, all live.
