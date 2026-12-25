@@ -142,7 +142,7 @@ packages:
     engines: {node: '>=18'}
 
   '@dockista/desktop@file:vendor/dockista-desktop-0.1.0.tgz':
-    resolution: {integrity: sha512-jwyq46zzTcjT1xzgCAPwQm895c2XMHLxDq+Y0maHROF4YoFLsW0z78IA9xVnAhPqq55EwFsO2ziRnfRrw1qmVg==, tarball: file:vendor/dockista-desktop-0.1.0.tgz}
+    resolution: {integrity: sha512-NMOD4DNphqhWrT1HLscfGWTJelbipB2vWlfNCF6dlhZ/NwkNoi/5TlmhWicAZA9vJKrUojCNU9X4zSWSMqbtBw==, tarball: file:vendor/dockista-desktop-0.1.0.tgz}
     version: 0.1.0
     peerDependencies:
       '@dockista/core': ^0.1.0

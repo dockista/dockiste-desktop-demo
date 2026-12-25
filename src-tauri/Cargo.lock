@@ -2873,7 +2873,7 @@ dependencies = [
 [[package]]
 name = "tauri-plugin-dockista"
 version = "0.1.0"
-source = "git+https://github.com/dockista/dockista-desktop.git#a035ed0f66ec918c2c7dacd5faa5df4245921d1c"
+source = "git+https://github.com/dockista/dockista-desktop.git#17c25806b44901268bcbcc0492d8fecfb38d8ea6"
 dependencies = [
  "serde",
  "serde_json",
